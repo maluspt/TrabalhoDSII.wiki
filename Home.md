@@ -1,5 +1,7 @@
-* Welcome to the TrabalhoDSII wiki!
 
-- [] Task 1
+***
+Welcome to the TrabalhoDSII wiki!
+
+- [x] Task 1
 - [] Task 2
  
