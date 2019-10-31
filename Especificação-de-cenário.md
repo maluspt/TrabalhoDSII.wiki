@@ -52,13 +52,12 @@
 
 ## Diagrama de sequência (Fluxo principal)
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20principal.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20principal%20sequencia.png)
 
 ***
 
-## Diagrama de sequência (Fluxo alternativo / CPF não cadastrado)
+## Diagrama de sequência (Fluxo alternativo)
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20alternativo.png)
 
 
 
