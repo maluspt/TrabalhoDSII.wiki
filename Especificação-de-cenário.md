@@ -1,18 +1,11 @@
-# Especificação de cenário - Disponibilizar NFe
+# Especificação de cenário - Fazer Cadastro
 
 
 ***
 
 ## Regras de Negócio Casos de Uso
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/Captura%20de%20Tela%202019-10-18%20às%2016.31.38.png)
-
-
-***
-
-## Casos de Disponibiliza NFe
-
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/Captura%20de%20Tela%202019-10-18%20às%2016.33.25.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/regra%20negocio.png)
 
 
 ***
@@ -20,21 +13,40 @@
 ## Fluxo principal
 
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/Captura%20de%20Tela%202019-10-18%20às%2016.33.57.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxoprincipal.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20alt4.png)
 
 
 ***
 
-## Fluxo alternativo
+## Fluxo alternativo: e-email e/ou CPF ja cadastrado
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/Captura%20de%20Tela%202019-10-18%20às%2016.34.11.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20alt3.png)
+
+*** 
+
+## Fluxo alternativo: dados inválidos ou não informados.
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxoalt2.png)
 
 ***
+
+## Fluxo alternativo: consumidor não aceita Termos de Uso.
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20alt.png)
+
+***
+
+## Requisitos não funcionais
+### Usabilidade
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/rqnf.png)
+
+
 
 ## Diagrama de classe
 
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/dominio%20de%20classe.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/diagrama.png)
 
 ***
 
