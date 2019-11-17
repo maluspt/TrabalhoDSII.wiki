@@ -67,22 +67,30 @@
 
 ***
 
-
-
-## Diagrama de classe
-
-
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/diagrama.png)
-
-***
-
 ## Diagrama de sequência (Fluxo principal)
 
-![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxo%20principal%20sequencia.png)
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxoPrincipalSequencia.jpg)
 
 ***
 
-## Diagrama de sequência (Fluxo alternativo)
+## Diagrama de sequência (Fluxo alternativo) - CPF já cadastrado
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxoaltcpf.jpg)
+
+***
+
+## Diagrama de sequência (Fluxo alternativo) - consumidor não aceita Termos de Uso
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/fluxoalttermos.jpg)
+
+***
+
+## Diagrama de classe do caso de uso
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/diagramaclasse.jpg)
+
+
+
 
 
 
