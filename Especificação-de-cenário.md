@@ -41,6 +41,32 @@
 ### Usabilidade
 ![](https://github.com/maluspt/TrabalhoDSII/blob/master/rqnf.png)
 
+***
+
+## Protótipos 
+
+### Tela inicial de login
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/75361003_3188384917844232_1536794368579469312_n.jpg)
+
+### Formulário de dados pessoais
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/76609865_2530804827009838_3567063557298192384_n.jpg)
+
+### Exibição dos termos de compromisso
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/75576351_2345768179008572_5713968638843682816_n.jpg)
+
+### Exibição formulário preferências de armazenamento e alertas.
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/75642415_2573068446119653_2362084596637499392_n.jpg)
+
+### Confirmação de email
+
+![](https://github.com/maluspt/TrabalhoDSII/blob/master/75388159_483415572381343_5622706588167962624_n.jpg)
+
+***
+
 
 
 ## Diagrama de classe
